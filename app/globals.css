@@ -2,26 +2,84 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@font-face {
+  font-family: 'Matador';
+  src: url('../app/fonts/Matador.ttf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
 }
-
-@media (prefers-color-scheme: dark) {
+ 
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --font-quicksand: 'Quicksand', sans-serif;
+    --font-matador: 'Matador', sans-serif;
+    --background: 273 100% 15%; /* Roxo escuro */
+    --foreground: 0 0% 100%; /* Branco */
+
+    --card: 273 100% 15%;
+    --card-foreground: 0 0% 100%;
+ 
+    --popover: 273 100% 15%;
+    --popover-foreground: 0 0% 100%;
+ 
+    --primary: 273 100% 15%; /* Roxo escuro */
+    --primary-foreground: 0 0% 100%;
+ 
+    --secondary: 330 100% 50%; /* Rosa */
+    --secondary-foreground: 0 0% 100%;
+ 
+    --muted: 273 50% 30%;
+    --muted-foreground: 0 0% 80%;
+ 
+    --accent: 151 35% 60%; /* Verde (#71c098) */
+    --accent-foreground: 273 100% 15%;
+ 
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 273 50% 30%;
+    --input: 273 50% 30%;
+    --ring: 273 100% 15%;
+ 
+    --radius: 0.5rem;
+  }
+ 
+  .dark {
+    --background: 273 100% 15%;
+    --foreground: 0 0% 100%;
+ 
+    --card: 273 100% 15%;
+    --card-foreground: 0 0% 100%;
+ 
+    --popover: 273 100% 15%;
+    --popover-foreground: 0 0% 100%;
+ 
+    --primary: 0 0% 100%;
+    --primary-foreground: 273 100% 15%;
+ 
+    --secondary: 330 100% 50%;
+    --secondary-foreground: 0 0% 100%;
+ 
+    --muted: 273 50% 30%;
+    --muted-foreground: 0 0% 80%;
+ 
+    --accent: 151 35% 60%; /* Verde (#71c098) */
+    --accent-foreground: 273 100% 15%;
+ 
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+ 
+    --border: 273 50% 30%;
+    --input: 273 50% 30%;
+    --ring: 0 0% 80%;
   }
 }
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+ 
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
   }
 }
