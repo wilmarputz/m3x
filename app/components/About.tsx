@@ -19,23 +19,19 @@ export default function Sobre() {
               />
             </div>
             <div className="md:w-1/2 p-8 bg-transparent text-white backdrop-blur-sm">
-              <h2 className="text-3xl font-bold mb-4 font-matador">O LEGADO DO NOSSO FUNDADOR:</h2>
-              <h3 className="text-xl mb-4">UMA PAIXÃO PELA AUTÊNTICA CULINÁRIA MEXICANA</h3>
-              <p className="mb-4">
-                Jorge, o fundador do nosso restaurante, cresceu em uma pequena vila no México
-                onde sua mãe administrava uma barraca de comida de rua. Desde jovem, ele
-                ficou fascinado pelos aromas e sabores da comida que ela preparava e
-                desenvolveu uma paixão pela culinária que o acompanhou por toda a vida.
+              <h2 className="text-3xl font-bold mb-4 font-matador">Sobre nós</h2>
+              <h3 className="text-xl mb-4 font-bold mt-6">¡Bienvenidos ao México em pleno coração de Lisboa!</h3>
+              <p className="mb-6">
+              Combinámos as raízes da autêntica cozinha mexicana com um toque moderno, tudo isto num ambiente descontraído e cheio de personalidade. \
+              Seja para partilhar com amigos, matar aquela saudade do México ou apenas provar algo novo (ai que saudade do que não vivemos ainda), 
+              cada prato é uma viagem — sem sair da mesa!
               </p>
               <p className="mb-4">
-                Após anos aperfeiçoando suas habilidades, Jorge decidiu abrir seu próprio
-                restaurante no coração de sua cidade natal, onde poderia compartilhar seu
-                amor pela culinária mexicana tradicional com o mundo.
+              Se estás à procura de sabor intenso, de quebrar a rotina e de viver uma experiência gastronómica caliente, 
+              este é o teu lugar. Não temos medo de ousar, e prometemos que vais querer repetir!
               </p>
-              <p>
-                Hoje, continuamos honrando o legado de Jorge servindo pratos mexicanos
-                autênticos e deliciosos que certamente satisfarão seus desejos e
-                transportarão seu paladar para o coração do México.
+              <p className='font-bold mt-12'>
+              Prontos para essa aventura? 
               </p>
             </div>
           </CardContent>

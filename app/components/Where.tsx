@@ -26,7 +26,7 @@ export default function OndeEstamos() {
               <h3 className="text-2xl font-bold mb-4">Localização</h3>
               <div className="flex items-start mb-4">
                 <MapPin className="mr-2 mt-1 flex-shrink-0" />
-                <p>Tv. da Praia 100 - Mercado da Ribeira<br />2805-194<br />Almada - Lisboa</p>
+                <p>Tv. da Praia 100 - Mercado da Romeira<br />2805-194<br />Almada - Lisboa</p>
               </div>
               <div className="flex items-start mb-4">
                 <Clock className="mr-2 flex-shrink-0" />

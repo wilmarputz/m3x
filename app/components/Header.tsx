@@ -36,13 +36,13 @@ export default function Header() {
 
         {/* Links à direita - escondidos em mobile */}
         <div className={`md:flex items-center space-x-6 ${isMenuOpen ? 'absolute top-full left-0 right-0 flex flex-col items-center space-y-4 space-x-0 bg-primary py-4' : 'hidden'} md:relative md:top-auto md:flex-row`}>
-          <Link href="#ondeEstamos" className="text-white text-xs hover:text-accent font-matador">
+          <Link href="#ondeEstamos" className="text-white text-xs hover:text-accent font-matador font-bold">
             ONDE ESTAMOS
           </Link>
-          <Link href="#menu" className="text-white text-xs hover:text-accent font-matador">
+          <Link href="#menu" className="text-white text-xs hover:text-accent font-matador font-bold">
             MENU
           </Link>
-          <Link href="#sobre" className="text-white text-xs hover:text-accent font-matador">
+          <Link href="#sobre" className="text-white text-xs hover:text-accent font-matador font-bold">
             SOBRE
           </Link>
         </div>
