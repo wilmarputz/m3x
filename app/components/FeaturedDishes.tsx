@@ -11,11 +11,7 @@ import { useState } from 'react'
 import { StaticImageData } from 'next/image'
 
 // Import your local images here
-import localImage2 from '@/public/Quesadilla.png'
-import localImage3 from '@/public/taco.png'
-import localImage5 from '@/public/Nachos.png'
-import localImage7 from '@/public/Burritos.png'
-import localImage10 from '@/public/kids.png'
+import localImage10 from '@/public/gallery/burrito2.png'
 import localImage11 from '@/public/gallery/taco2.png'
 import galleryImage1 from '@/public/gallery/nachos1.png'
 import galleryImage2 from '@/public/gallery/batatas1.png'
@@ -62,7 +58,7 @@ const categories: Record<string, Category> = {
     ]
   },
   Quesadillas: {
-    image: localImage2,
+    image: galleryImage5,
     items: [
       { name: 'Quesadilla de Hongos', description: 'Quesadilla recheada com cogumelos', price: '10€' },
       { name: 'Quesadilla de Tinga de Pollo', description: 'Quesadilla com frango desfiado', price: '10€' },
@@ -71,7 +67,7 @@ const categories: Record<string, Category> = {
     ]
   },
   Tacos: {
-    image: localImage3,
+    image: galleryImage8,
     items: [
       { name: 'Tacos Gobernador', description: 'Tacos recheados com camarão, queijo, cebola', price: '11€' },
       { name: 'Tacos al Pastor', description: 'Tacos com carne de porco marinada, abacaxi e cebola', price: '10€' },
@@ -80,7 +76,7 @@ const categories: Record<string, Category> = {
     ]
   },
   Burritos: {
-    image: localImage7,
+    image: localImage10,
     items: [
       { name: 'Barbacoa', description: 'Burrito com carne de boi desfiada, feijão, arroz e queijo', price: '10,5€' },
       { name: 'Camarón Crujiente', description: 'Burrito com camarão crocante, abacate e sour cream', price: '11€' },
@@ -89,13 +85,13 @@ const categories: Record<string, Category> = {
     ]
   },
   Kids: {
-    image: localImage10,
+    image: galleryImage6,
     items: [
       { name: 'Panados de Frango', description: 'Panados de frango acompanhados com batatas fritas', price: '8€' },
     ]
   },
   Botanitas: {
-    image: localImage5,
+    image: galleryImage2,
     items: [
       { name: 'Nachos', description: 'Nachos crocantes', price: '3€' },
       { name: 'Guacamole', description: 'Guacamole fresco com nachos', price: '3€' },
@@ -214,7 +210,7 @@ export default function FeaturedDishes() {
                         <CardContent className="p-3 sm:p-4">
                           <h4 className="font-bold text-lg sm:text-xl mb-1 sm:mb-2 text-white">{item.name}</h4>
                           <p className="text-xs sm:text-sm mb-1 sm:mb-2 text-white/80">{item.description}</p>
-                          <p className="font-bold text-base sm:text-lg text-[#FF1493]">{item.price}</p>
+                          <p className="font-bold text-base sm:text-lg text-[#ffdaee]">{item.price}</p>
                         </CardContent>
                       </Card>
                     ))}
